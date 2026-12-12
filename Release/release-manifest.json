@@ -1,69 +1,71 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "product": "Splendor",
-  "versionName": "1.02",
-  "versionCode": 2,
-  "applicationId": "com.MRX2.Splendor",
-  "platform": "Android",
-  "architectures": [
-    "arm64-v8a"
-  ],
-  "minSdkVersion": 29,
-  "targetSdkVersion": 36,
-  "artifact": {
-    "fileName": "Splendor-1.02.apk",
-    "sizeBytes": 103617894,
-    "sha256": "6c9058e5f7cec893bf0b0ffb55f3dea1f5960cb30494e448d30937e7c07677f7"
+  "versionName": "1.5.1",
+  "tag": "v1.5.1",
+  "desktopOS": "Windows",
+  "headset": {
+    "platform": "PICO",
+    "appVersion": "1.5.1",
+    "validatedBuild": "RC5",
+    "storeListing": null
   },
-  "signature": {
-    "verified": true,
-    "scheme": "v2",
-    "certificateSubject": "C=US, O=Android, CN=Android Debug",
-    "certificateSha256": "80786783562575697040fdcdbbbdd20a2e05355571ace5494d30169099422078",
-    "sameCertificateAsPreviousRelease": false,
-    "upgradeNote": "Uninstall 1.01 before installing 1.02; the signing certificates differ."
+  "protocol": {
+    "minimum": 2,
+    "maximum": 4,
+    "tested": 4
   },
-  "validation": {
-    "checkedOn": "2026-11-26",
-    "timezone": "Asia/Shanghai",
-    "apkMetadata": "passed",
-    "fileCopyIntegrity": "passed",
-    "apkSignatureIntegrity": "passed",
-    "pluginZipInstallInCleanBlender": "passed",
-    "deviceInstallAndRuntime": "same-source-test-build-tested-by-project-maintainer",
-    "exactSourceCommitAssociation": "recorded-in-private-source-repository",
-    "independentRuntimeRetest": "not-performed"
-  },
-  "requiredCompanion": {
-    "product": "Splendor Blender add-on",
-    "displayName": "Splendor",
-    "version": "3.22.0",
-    "fileName": "MeshSyncBlender_v3.22.0.zip",
-    "sizeBytes": 92342,
-    "sha256": "eefedc9a1518dc34b87decadf805b95b2f5e075647208de416b78077ed98747e",
-    "archiveEntryPoint": "MeshSyncBlender/__init__.py",
-    "installationRequired": true
-  },
-  "testedCombination": {
-    "reportedBy": "project-maintainer",
-    "reportedOn": "2026-11-26",
-    "actualTestDate": "2026-11-26",
-    "hardware": "PICO development test device",
-    "desktopApplication": "Blender",
-    "desktopVersion": "5.2",
-    "desktopOS": "Windows",
-    "apkVersion": "1.02",
-    "pluginVersion": "3.22.0",
-    "status": "partially-tested",
-    "notes": [
-      "The device test used a test build of the same source before the version number was changed to 1.02; the published APK was not installed on a device again before release.",
-      "Two plug-in fixes (headset edits ignored after Stop; child transforms not echoed while a parent is dragged) were added after the device test and verified in Blender with simulated packets only.",
-      "macOS was not tested with this version."
-    ],
-    "independentlyRetested": false
-  },
-  "previousRelease": "v1.01",
-  "usageGuide": "docs/GettingStarted.zh-CN.md",
-  "usageGuideUrl": "https://github.com/pengfei2028-arch/splendor-downloads/blob/main/docs/GettingStarted.zh-CN.md",
-  "bundledUsageGuide": "GettingStarted.zh-CN.md"
+  "plugins": [
+    {
+      "host": "blender",
+      "version": "3.25.0",
+      "fileName": "MeshSyncBlender_v3.25.0.zip",
+      "sizeBytes": 104136,
+      "sha256": "5b24b38fe8ec91944a7e31def80a076f3c49bc17bc1d7a691964eddc034f7535",
+      "archiveEntryPoint": "MeshSyncBlender/__init__.py",
+      "url": "https://github.com/pengfei2028-arch/splendor-downloads/releases/download/v1.5.1/MeshSyncBlender_v3.25.0.zip",
+      "tested": {
+        "zh": "Windows · Blender 5.2 · PICO · Wi-Fi 和 USB",
+        "en": "Windows · Blender 5.2 · PICO · Wi-Fi and USB"
+      },
+      "scope": {
+        "zh": "在 Blender 5.2 的后台环境和 PICO 1.5.1 RC5 上验证了 Wi-Fi 同步、调色与骨骼数据，并用 USB 核对场景传输。Blender 4.5.1 仅验证安装、启用与导出。",
+        "en": "Automated tests with Blender 5.2 and PICO 1.5.1 RC5 covered Wi-Fi, color and skeleton data, plus scene transfer over USB. Blender 4.5.1 checks covered installation, activation and export only."
+      }
+    },
+    {
+      "host": "cinema4d",
+      "version": "1.2.1",
+      "fileName": "Splendor-Cinema4D-1.2.1.zip",
+      "sizeBytes": 50563,
+      "sha256": "ac5604e2dd4689b02b2c5507cbd1e2a1c59f20e6b91751c52515a01887f2957d",
+      "archiveEntryPoint": "Splendor/Splendor.pyp",
+      "url": "https://github.com/pengfei2028-arch/splendor-downloads/releases/download/v1.5.1/Splendor-Cinema4D-1.2.1.zip",
+      "tested": {
+        "zh": "Windows · Cinema 4D 2026.4.0 · PICO · Wi-Fi 和 USB",
+        "en": "Windows · Cinema 4D 2026.4.0 · PICO · Wi-Fi and USB"
+      },
+      "scope": {
+        "zh": "在 PICO 1.5.1 RC5 上手填 IP，目视确认了 Wi-Fi 下的动画、调色和连续移动。另核对了实体 USB 的场景接收。自动发现与多人同步未在本轮验收。",
+        "en": "Wi-Fi testing with a manually entered IP on PICO 1.5.1 RC5 included a visual check of animation, color and continuous movement. USB scene reception was verified separately. Discovery and group review were outside this test."
+      }
+    },
+    {
+      "host": "maya",
+      "version": "1.2.1",
+      "fileName": "Splendor-Maya-1.2.1.zip",
+      "sizeBytes": 45888,
+      "sha256": "a937f3dd94c604ef0ba9c36e749c5d477f23ef7d7a9ed146d9e0a47309ae77b5",
+      "archiveEntryPoint": "SplendorMaya.mod",
+      "url": "https://github.com/pengfei2028-arch/splendor-downloads/releases/download/v1.5.1/Splendor-Maya-1.2.1.zip",
+      "tested": {
+        "zh": "Windows · Maya 2026.0 · PICO · Wi-Fi 和 USB",
+        "en": "Windows · Maya 2026.0 · PICO · Wi-Fi and USB"
+      },
+      "scope": {
+        "zh": "使用 Maya 2026.0 自带的 Python 环境连接 PICO 1.5.1 RC5。Wi-Fi 自动化测试覆盖 12 帧骨骼动画、调色、单顶点编辑和撤销，另检查了 USB 场景传输。本轮未逐项进行界面操作验收。",
+        "en": "Automated checks with Maya 2026.0’s Python environment and PICO 1.5.1 RC5 covered 12 frames of skeletal animation, color, a single vertex edit and undo over Wi-Fi. USB scene transfer was also verified. Interactive controls were not individually retested."
+      }
+    }
+  ]
 }
