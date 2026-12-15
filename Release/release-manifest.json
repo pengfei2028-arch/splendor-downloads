@@ -1,13 +1,13 @@
 {
   "schemaVersion": 3,
   "product": "Splendor",
-  "versionName": "1.5.1",
-  "tag": "v1.5.1",
+  "versionName": "1.6.0",
+  "tag": "v1.6.0",
   "desktopOS": "Windows",
   "headset": {
     "platform": "PICO",
-    "appVersion": "1.5.1",
-    "validatedBuild": "RC5",
+    "appVersion": "1.6.0",
+    "validatedBuild": "RC3",
     "storeListing": null
   },
   "protocol": {
@@ -18,24 +18,28 @@
   "plugins": [
     {
       "host": "blender",
-      "version": "3.25.0",
-      "fileName": "MeshSyncBlender_v3.25.0.zip",
-      "sizeBytes": 104136,
-      "sha256": "5b24b38fe8ec91944a7e31def80a076f3c49bc17bc1d7a691964eddc034f7535",
+      "version": "3.26.0",
+      "updatedAt": "2026-12-15",
+      "tag": "v1.6.0",
+      "fileName": "MeshSyncBlender_v3.26.0.zip",
+      "sizeBytes": 125374,
+      "sha256": "ce1ad48e40ebd86219d44fbd2d19be632a7ed43771db2517d6871a1445b8d6db",
       "archiveEntryPoint": "MeshSyncBlender/__init__.py",
-      "url": "https://github.com/pengfei2028-arch/splendor-downloads/releases/download/v1.5.1/MeshSyncBlender_v3.25.0.zip",
+      "url": "https://github.com/pengfei2028-arch/splendor-downloads/releases/download/v1.6.0/MeshSyncBlender_v3.26.0.zip",
       "tested": {
-        "zh": "Windows · Blender 5.2 · PICO · Wi-Fi 和 USB",
-        "en": "Windows · Blender 5.2 · PICO · Wi-Fi and USB"
+        "zh": "Windows · Blender 5.3.1 · PICO · Wi-Fi 和 USB",
+        "en": "Windows · Blender 5.3.1 · PICO · Wi-Fi and USB"
       },
       "scope": {
-        "zh": "在 Blender 5.2 的后台环境和 PICO 1.5.1 RC5 上验证了 Wi-Fi 同步、调色与骨骼数据，并用 USB 核对场景传输。Blender 4.5.1 仅验证安装、启用与导出。",
-        "en": "Automated tests with Blender 5.2 and PICO 1.5.1 RC5 covered Wi-Fi, color and skeleton data, plus scene transfer over USB. Blender 4.5.1 checks covered installation, activation and export only."
+        "zh": "原生 3D 高斯仅在 Blender 5.3.1、插件 3.26.0 和 PICO 版 Splendor 1.6.0 上验证。RC2 联测覆盖 Wi-Fi 和 USB 时间轴预览。头显端 1.5.1 仍可同步普通模型。Blender 4.5.1、5.2.0 和 5.3.1 均通过安装与升级检查。",
+        "en": "Native 3D Gaussian preview was tested only with Blender 5.3.1, plugin 3.26.0 and Splendor 1.6.0 on PICO. RC2 tests covered timeline playback over Wi-Fi and USB. Headset app 1.5.1 still supports mesh sync. Installation and upgrade checks passed on Blender 4.5.1, 5.2.0 and 5.3.1."
       }
     },
     {
       "host": "cinema4d",
       "version": "1.2.1",
+      "updatedAt": "2026-12-13",
+      "tag": "v1.5.1",
       "fileName": "Splendor-Cinema4D-1.2.1.zip",
       "sizeBytes": 50563,
       "sha256": "ac5604e2dd4689b02b2c5507cbd1e2a1c59f20e6b91751c52515a01887f2957d",
@@ -53,6 +57,8 @@
     {
       "host": "maya",
       "version": "1.2.1",
+      "updatedAt": "2026-12-13",
+      "tag": "v1.5.1",
       "fileName": "Splendor-Maya-1.2.1.zip",
       "sizeBytes": 45888,
       "sha256": "a937f3dd94c604ef0ba9c36e749c5d477f23ef7d7a9ed146d9e0a47309ae77b5",
